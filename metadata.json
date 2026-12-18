@@ -1,0 +1,6 @@
+{
+  "name": "FinChain Forge 2K26",
+  "description": "AI-Powered Blockchain-Based Smart Lending and Financial Trust Platform with real in-browser SHA-256 ledger, Logistic Regression ML underwriting, IPFS content addressing, and deterministic smart contract state machine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
